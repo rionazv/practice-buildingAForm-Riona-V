@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice: HTML & CSS - 5 - Building a Form</title>
+</head>
+
+<body>
+    
+    <h1>Practice: HTML & CSS - 5 - Building a Form</h1>
+
+    <form>
+
+        <fieldset>
+
+            <legend>Contact information</legend>
+
+            <label for="fullname">Full name:</label><br>
+            <input type="text" id="fullname" name="fullname" placeholder="John Doe" required><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="example@example.com" required><br>
+
+            <label for="password">Password (3-8 characters):</label><br>
+            <input type="password" id="password" name="password" minlength="3" maxlength="8" required><br>
+
+        </fieldset>
+
+
+        <div style="display: block;">
+
+            <fieldset>
+
+                <legend>Feedback</legend>
+
+                <label for="feedbacktype">Feedback type:</label><br>
+                <select name="feedbacktype" id="feedbacktype">
+                    <option value="bugreport">Bug report</option>
+                    <option value="suggestion">Suggestion</option>
+                    <option value="accounthelp">Help with my account</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <br><br>
+
+                <label for="feedbacktext">Enter your feedback:</label><br>
+                <textarea name="feedbacktext" id="feedbacktext" rows="5" cols="30" placeholder="Type feedback here..." required></textarea>
+
+                <br><br>
+
+                <p>Have you experienced any of the following? Check all that apply.</p>
+                <input type="checkbox" id="slowload" name="otherissues" value="slowload" checked>
+                <label for="slowload">Slow loading times</label><br>
+                <input type="checkbox" id="crashes" name="otherissues" value="crashes">
+                <label for="crashes">Crashes</label><br>
+                <input type="checkbox" id="incorrectdisplay" name="otherissues" value="incorrectdisplay">
+                <label for="incorrectdisplay">Incorrectly displayed information</label><br><br>
+
+            </fieldset>
+
+        </div>
+
+
+        <fieldset>
+
+            <legend>Contact preferences</legend>
+
+            <label for=""></label>
+            <input type="radio" id="contactemail" name="pref_contact" value="contactemail" checked>
+            <label for="contactemail">Email</label><br>
+            <input type="radio" id="contactphone" name="pref_contact" value="contactphone">
+            <label for="contactphone">Phone</label><br>
+            <input type="radio" id="contactpigeon" name="pref_contact" value="contactpigeon">
+            <label for="contactpigeon">Carrier pigeon</label>
+
+        </fieldset>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+</body>
+
+</html>
