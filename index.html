@@ -11,7 +11,7 @@
     
     <h1>Practice: HTML & CSS - 5 - Building a Form</h1>
 
-    <form>
+    <form action="index.html">
 
         <fieldset>
 
@@ -53,8 +53,10 @@
                 <p>Have you experienced any of the following? Check all that apply.</p>
                 <input type="checkbox" id="slowload" name="otherissues" value="slowload" checked>
                 <label for="slowload">Slow loading times</label><br>
+                
                 <input type="checkbox" id="crashes" name="otherissues" value="crashes">
                 <label for="crashes">Crashes</label><br>
+
                 <input type="checkbox" id="incorrectdisplay" name="otherissues" value="incorrectdisplay">
                 <label for="incorrectdisplay">Incorrectly displayed information</label><br><br>
 
@@ -68,15 +70,19 @@
             <legend>Contact preferences</legend>
 
             <label for=""></label>
-            <input type="radio" id="contactemail" name="pref_contact" value="contactemail" checked>
+
+            <input type="radio" id="contactemail" name="pref_contact" value="email" checked>
             <label for="contactemail">Email</label><br>
-            <input type="radio" id="contactphone" name="pref_contact" value="contactphone">
+
+            <input type="radio" id="contactphone" name="pref_contact" value="phone">
             <label for="contactphone">Phone</label><br>
-            <input type="radio" id="contactpigeon" name="pref_contact" value="contactpigeon">
+
+            <input type="radio" id="contactpigeon" name="pref_contact" value="carrierpigeon">
             <label for="contactpigeon">Carrier pigeon</label>
 
         </fieldset>
 
+        <input type="reset">
         <input type="submit" value="Submit">
 
     </form>
